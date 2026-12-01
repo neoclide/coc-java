@@ -1,6 +1,6 @@
 {
   "name": "coc-java",
-  "version": "1.56.7",
+  "version": "1.56.8",
   "description": "Java language extension for coc.nvim",
   "main": "lib/index.js",
   "publisher": "chemzqm",
