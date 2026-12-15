@@ -1499,7 +1499,7 @@
     "fmtr": "^1.1.2",
     "fs-extra": "^10.0.0",
     "glob": "^13.0.6",
-    "jdk-utils": "^0.5.1",
+    "jdk-utils": "^0.7.1",
     "marked": "^4.0.12",
     "semver": "^7.6.3",
     "typescript": "6.0.3",
